@@ -1,0 +1,31 @@
+{
+  "name": "Rishi Raj",
+  "erpNo": "RU-26-01549",
+  "program": "B.Tech in Computer Science and Engineering (AI & ML)",
+  "university": "Rungta International Skills University, Bhilai",
+  "about": "I am a first-year B.Tech Computer Science and Engineering (AI & ML) student at Rungta International Skills University, Bhilai. I enjoy building responsive web applications using HTML, CSS, and JavaScript, and exploring Python and machine learning.",
+  "education": [
+    {
+      "degree": "B.Tech in CSE (AI & ML)",
+      "institution": "Rungta International Skills University, Bhilai",
+      "year": "2026–2030, Pursuing"
+    },
+    {
+      "degree": "Senior Secondary (Class 12, Science)",
+      "institution": "St. Joseph Public School, Kalinagar, Begusarai, CBSE",
+      "year": "2025–26"
+    },
+    {
+      "degree": "Secondary (Class 10)",
+      "institution": "CBSE Board",
+      "year": "Completed"
+    }
+  ],
+  "skills": ["HTML5", "CSS3", "JavaScript", "Python", "Git & GitHub", "JSON"],
+  "contact": {
+    "email": "your.email@example.com",
+    "githubUrl": "https://github.com/rishi raj",
+    "githubHandle": "github.com/rishi raj",
+    "location": "Bhilai, Chhattisgarh, India"
+  }
+}
